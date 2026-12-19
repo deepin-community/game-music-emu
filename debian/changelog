@@ -7,6 +7,12 @@ game-music-emu (0.6.3.2-7deepin2) unstable; urgency=medium
     fields are properly initialised   Upstream:
     https://github.com/libgme/game-music-
     emu/commit/76c49fac89aaefa232fb44b2ef7d924e56bf2f30
+  * fix(cve): CVE-2026-151647 (high) - Vgm_Emu.cpp: Fixed a crash caused
+    by too small PSG clock value / Vgm_Emu: Clamp the PSG clock to 1 Mhz
+    on lower bound   Upstream: https://github.com/libgme/game-music-
+    emu/commit/7d5168b902af54d65f6b3c6e786cf66dda40dc00,https://github.c
+    om/libgme/game-music-
+    emu/commit/a09545417210df1341fb1cf26465bc381fcc1557
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 21 Oct 2026 01:54:01 +0800
 
